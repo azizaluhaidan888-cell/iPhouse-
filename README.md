@@ -25,9 +25,13 @@ Your iPhone becomes a mouse and keyboard for your Windows computer.
 
 step 4: setup 
 1- after extracting tap on the setup file where the type is Windows batch file (the first setup file )
+
 2-it will open a powershell window wait until its done that tap enter (it will tell you)
+
 3-tap on start it will open a CMD window with this text ((Waiting for the iPhone (cable in, Personal Hotspot on)...))
+
 4-if the setup is right it will show more text after it loads ((Ready. On the iPhone open  http://172.20.10.2:8765))
+
 5-on your phone open  http://172.20.10.2:8765 on safari and enjoy
 
 
