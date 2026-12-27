@@ -9,8 +9,8 @@ Your iPhone becomes a mouse and keyboard for your Windows computer.
 # First time only
 
 ## Step 1: Get two free programs
-1. Click [here for Python](https://www.python.org/downloads/release/python-31316/). Scroll down and click **Windows installer (64-bit)**. Open the file and click **Install Now**. ((we need this for the app to work))
-2. Click [here for iTunes](https://www.apple.com/itunes/download/win64). Open the file and keep clicking **Next** until it finishes. ((we need this so the phone can connect to the pc via usb)) (apple devices is and alternative aswell))
+1. just download python - Click [here for Python](https://www.python.org/downloads/release/python-31316/). Scroll down and click **Windows installer (64-bit)**. Open the file and click **Install Now**. ((we need this for the app to work))
+2. Click [here for iTunes](https://www.apple.com/itunes/download/win64). Open the file and keep clicking **Next** until it finishes. ((we need this so the phone can connect to the pc via usb)) (apple devices is an alternative aswell))
 3. **Restart your computer.**
 
 ## Step 2: Get iPhouse
